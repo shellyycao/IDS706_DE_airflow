@@ -1,0 +1,10 @@
+{"timestamp":"2025-11-05T01:57:03.218585Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:57:03.219861Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo_trans.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:57:03.527060Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/demo_trans.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-11-05T01:57:03.576453Z","level":"info","event":"Removed file: /opt/airflow/data/sales_transformed.csv","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.576772Z","level":"info","event":"Removed file: /opt/airflow/data/customers.csv","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.576977Z","level":"info","event":"Removed file: /opt/airflow/data/merged_data.csv","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.577076Z","level":"info","event":"Removed file: /opt/airflow/data/customers_transformed.csv","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.577215Z","level":"info","event":"Removed file: /opt/airflow/data/sales.csv","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.577397Z","level":"info","event":"Clean process completed!","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.577194Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}

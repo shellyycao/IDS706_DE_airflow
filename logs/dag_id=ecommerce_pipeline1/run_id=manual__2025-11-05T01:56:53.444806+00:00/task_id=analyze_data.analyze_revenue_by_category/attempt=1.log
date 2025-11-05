@@ -1,0 +1,14 @@
+{"timestamp":"2025-11-05T01:57:01.498703Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:57:01.499416Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo_trans.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:57:01.627796Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/demo_trans.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-11-05T01:57:01.702479Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.702892Z","level":"info","event":"========== REVENUE BY CATEGORY ==========","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703051Z","level":"info","event":"Category             Transactions    Total Revenue   Avg Value","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703560Z","level":"info","event":"-----------------------------------------------------------------","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703908Z","level":"info","event":"Sports               25              $37911.15       $225.65","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704177Z","level":"info","event":"Electronics          24              $31053.10       $200.40","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704659Z","level":"info","event":"Clothing             18              $25861.48       $219.93","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704989Z","level":"info","event":"Home & Garden        14              $20661.97       $212.45","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.705731Z","level":"info","event":"Books                19              $15920.35       $177.10","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.705797Z","level":"info","event":"=================================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.702582Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}

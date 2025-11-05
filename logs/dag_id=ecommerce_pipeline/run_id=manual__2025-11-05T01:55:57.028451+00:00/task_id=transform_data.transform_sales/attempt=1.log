@@ -1,0 +1,4 @@
+{"timestamp":"2025-11-05T01:55:59.732981Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:55:59.733753Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:55:59.834691Z","level":"error","event":"Task not found in Dag during start up","dag_id":"ecommerce_pipeline","task_id":"transform_data.transform_sales","bundle":"BundleInfo(name='dags-folder', version=None)","path":"demo.py","logger":"task","filename":"task_runner.py","lineno":643}
+{"timestamp":"2025-11-05T01:55:59.843862Z","level":"warning","event":"Process exited abnormally","exit_code":1,"logger":"task"}

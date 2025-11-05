@@ -1,0 +1,8 @@
+{"timestamp":"2025-11-05T01:38:42.970892Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:38:42.971624Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:38:43.201453Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/demo.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-11-05T01:38:43.267790Z","level":"info","event":"Analysis error: column \"customer_segment\" does not exist","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:43.268269Z","level":"info","event":"LINE 3:                             customer_segment,","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:43.268372Z","level":"info","event":"                                    ^","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:43.268451Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:43.267552Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}

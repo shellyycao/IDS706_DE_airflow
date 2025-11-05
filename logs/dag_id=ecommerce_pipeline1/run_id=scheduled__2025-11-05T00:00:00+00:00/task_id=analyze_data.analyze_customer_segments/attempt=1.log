@@ -1,0 +1,12 @@
+{"timestamp":"2025-11-05T01:57:03.224920Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:57:03.230745Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo_trans.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:57:03.512150Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/demo_trans.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-11-05T01:57:03.616261Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.617110Z","level":"info","event":"========== CUSTOMER SEGMENT ANALYSIS ==========","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.617775Z","level":"info","event":"Segment         Customers    Total Revenue   Avg Order Value","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.618924Z","level":"info","event":"-----------------------------------------------------------------","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.619376Z","level":"info","event":"Standard        27           $99544.60       $199.47","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.619660Z","level":"info","event":"Premium         22           $84413.68       $204.63","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.620074Z","level":"info","event":"Basic           20           $78857.82       $222.67","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.620415Z","level":"info","event":"=================================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:03.616256Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}

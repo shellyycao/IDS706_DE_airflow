@@ -1,0 +1,18 @@
+{"timestamp":"2025-11-05T01:57:01.505060Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:57:01.505568Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo_trans.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:57:01.630937Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/demo_trans.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-11-05T01:57:01.701705Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.702333Z","level":"info","event":"========== CUSTOMER VALUE MODEL RESULTS ==========","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703101Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703415Z","level":"info","event":"High Value Customers: 7","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703719Z","level":"info","event":"Medium Value Customers: 44","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.703881Z","level":"info","event":"Low Value Customers: 18","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704018Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704177Z","level":"info","event":"--- Top 5 High Value Customers ---","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704620Z","level":"info","event":"1. CUST0089 (Basic) - $8281.23 spent, 3 purchases","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704724Z","level":"info","event":"2. CUST0041 (Standard) - $6695.68 spent, 3 purchases","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704779Z","level":"info","event":"3. CUST0052 (Standard) - $4860.38 spent, 3 purchases","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704831Z","level":"info","event":"4. CUST0080 (Basic) - $3873.75 spent, 3 purchases","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704884Z","level":"info","event":"5. CUST0025 (Premium) - $2827.11 spent, 4 purchases","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.704938Z","level":"info","event":"==================================================","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:57:01.701716Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}

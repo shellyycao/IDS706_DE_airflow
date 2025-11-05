@@ -1,0 +1,8 @@
+{"timestamp":"2025-11-05T01:38:42.312956Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-05T01:38:42.315243Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/demo.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-05T01:38:42.488781Z","level":"warning","event":"The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/demo.py","lineno":6,"logger":"py.warnings"}
+{"timestamp":"2025-11-05T01:38:42.568642Z","level":"info","event":"Analysis error: column \"product_category\" does not exist","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:42.569098Z","level":"info","event":"LINE 3:                             product_category,","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:42.569237Z","level":"info","event":"                                    ^","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:42.569606Z","level":"info","event":"","logger":"task.stdout"}
+{"timestamp":"2025-11-05T01:38:42.568718Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":218}
